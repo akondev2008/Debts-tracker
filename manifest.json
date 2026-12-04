@@ -1,0 +1,19 @@
+{
+  "name": "Долги и Общий чек",
+  "short_name": "Долги",
+  "description": "Учёт долгов и разделение общих чеков",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090B10",
+  "theme_color": "#090B10",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
